@@ -1,58 +1,113 @@
 # Nithish K.S. — Developer Portfolio
 
-A responsive personal portfolio built with **HTML, CSS and vanilla JavaScript**. It uses a dark editorial-style layout with lime accents, subtle reveal animations, a mobile navigation menu, and sections for About, Skills, Projects, Journey and Contact.
+A modern, responsive personal portfolio showcasing my skills, projects, technical journey, and professional background.
 
-## Project structure
+🌐 **Live Portfolio:** https://nithish2006-oss.github.io/Nithish-Portfolio-/
+
+## 🚀 Overview
+
+This portfolio is built using HTML5, CSS3, and Vanilla JavaScript, featuring a dark editorial-inspired design with lime accents and smooth animations.
+
+It highlights my technical skills, development projects, career journey, and contact information in a clean and responsive interface.
+
+## ✨ Features
+
+- Modern dark-themed UI with lime accents.
+- Fully responsive design.
+- Smooth scroll and reveal animations.
+- Mobile-friendly navigation menu.
+- About Me section.
+- Technical Skills showcase.
+- Projects portfolio.
+- Education and career journey.
+- Contact section with professional links.
+
+## 🛠️ Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript (Vanilla JS)
+- Google Fonts
+  - DM Mono
+  - DM Sans
+  - Manrope
+
+## 📂 Project Structure
 
 ```text
 Nithish-Portfolio/
+│
 ├── index.html
 ├── style.css
 ├── script.js
 ├── README.md
+│
 └── assets/
     └── nithish.jpg
 ```
 
-## Run locally
+## 💻 Run Locally
 
-1. Download or clone this repository.
-2. Keep `index.html`, `style.css`, `script.js`, and the `assets` folder together in the same structure.
-3. Open `index.html` in a web browser.
+1. Clone this repository:
 
-No framework, package installation, or build command is required.
+   ```bash
+   git clone https://github.com/nithish2006-oss/Nithish-Portfolio.git
+   ```
 
-## Publish with GitHub Pages
+2. Navigate to the project directory:
 
-1. Open your repository: https://github.com/nithish2006-oss/Nithish-Portfolio
-2. Upload the files and folders from this project to the repository root (not the ZIP file itself).
-3. Make sure `index.html` is in the repository root and the `assets` folder is uploaded.
-4. Commit the changes to the `main` branch.
-5. In **Settings → Pages**, select **Deploy from a branch**, choose `main` and `/(root)`, then save.
-6. After deployment completes, visit: https://nithish2006-oss.github.io/Nithish-Portfolio/
+   ```bash
+   cd Nithish-Portfolio
+   ```
 
-## Add your CV
+3. Open `index.html` in your browser.
 
-1. Rename your resume PDF to `Nithish-KS-CV.pdf`.
-2. Upload it to the repository root, alongside `index.html`.
-3. To show a CV download link on the homepage, add this inside the `<div class="hero-actions">` element in `index.html`:
+No additional dependencies, frameworks, or build tools are required.
 
-```html
-<a class="btn btn-quiet" href="Nithish-KS-CV.pdf" download>
-  Download CV <span>↓</span>
-</a>
-```
+## 🌐 Deployment
 
-## Before publishing
+This portfolio is hosted using GitHub Pages.
 
-- Check every project title and description and edit anything that does not exactly match your completed work.
-- Add project GitHub links only when you have the correct repository URLs.
-- Check your email, LinkedIn URL, and profile photo.
-- The current project does not include a CV PDF; add it separately using the steps above.
+**Live Website:**
 
-## Technologies
+https://nithish2006-oss.github.io/Nithish-Portfolio-/
 
-- HTML5
-- CSS3
-- Vanilla JavaScript
-- Google Fonts (DM Mono, DM Sans, Manrope)
+To deploy your own version:
+
+1. Fork or clone this repository.
+2. Push your changes to the `main` branch.
+3. Open repository Settings.
+4. Navigate to Pages.
+5. Select Deploy from a branch.
+6. Choose `main` and `/(root)`.
+7. Save your settings.
+
+## 📄 Resume / CV
+
+My portfolio can include a downloadable resume in PDF format.
+
+To enable CV downloads:
+
+1. Add your resume PDF to the repository root.
+2. Name it `Nithish-KS-CV.pdf`.
+3. Add a download link inside the homepage HTML.
+
+## 👨‍💻 About Me
+
+**Nithish K.S.**
+
+Aspiring Software Developer interested in Java Full Stack Development, Python Development, and Data Analytics.
+
+I enjoy building practical projects, exploring new technologies, and continuously improving my programming skills.
+
+## 📬 Connect With Me
+
+- **GitHub:** https://github.com/nithish2006-oss
+- **Portfolio:** https://nithish2006-oss.github.io/Nithish-Portfolio-/
+- **LinkedIn:** https://www.linkedin.com/in/nithish-ks-277b702a6/
+
+---
+
+⭐ If you find this project interesting, feel free to explore my portfolio and repositories.
+
+**Built with ❤️ by Nithish K.S.**
