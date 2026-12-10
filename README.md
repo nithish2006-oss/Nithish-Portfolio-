@@ -86,12 +86,6 @@ To deploy your own version:
 
 My portfolio can include a downloadable resume in PDF format.
 
-To enable CV downloads:
-
-1. Add your resume PDF to the repository root.
-2. Name it `Nithish-KS-CV.pdf`.
-3. Add a download link inside the homepage HTML.
-
 ## 👨‍💻 About Me
 
 **Nithish K.S.**
